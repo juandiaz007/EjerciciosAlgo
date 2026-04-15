@@ -1,3 +1,5 @@
+package ejercicioPersonas;
+
 import java.util.Arrays;
 
 public class OrdenadorPersonas {
